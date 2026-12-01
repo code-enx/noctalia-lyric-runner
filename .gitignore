@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.sock
+*.lock
+runtime.json
+spotify_auth.json
+local_likes.json
+offsets.json
+.DS_Store

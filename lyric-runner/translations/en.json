@@ -1,0 +1,33 @@
+{
+  "settings": {
+    "spotify_client_id": {
+      "label": "Spotify Client ID (OAuth PKCE)",
+      "description": "Free app Client ID from developer.spotify.com/dashboard with redirect URI http://127.0.0.1:8888/callback for real-time Liked Songs sync."
+    },
+    "heart_color_mode": {
+      "label": "Heart Accent Color",
+      "description": "Color used when the heart icon is filled.",
+      "options": {
+        "rose": "Rose Pulse (#FF4D6D)",
+        "spotify": "Spotify Green (#1ED760)",
+        "theme": "Noctalia Theme Primary"
+      }
+    },
+    "use_desktop_fallback": {
+      "label": "Spotify Desktop Shortcut Fallback",
+      "description": "When Spotify Web API OAuth is not connected yet, send Alt+Shift+B to the Spotify window as a fallback when clicking the heart."
+    },
+    "width": {
+      "label": "Bar Width (px)",
+      "description": "Total width of the Lyric Runner widget inside the top panel."
+    },
+    "show_album_art": {
+      "label": "Show Album Art",
+      "description": "Display rounded album artwork thumbnail with subtle cross-fade."
+    },
+    "hide_when_stopped": {
+      "label": "Hide When Spotify Is Closed",
+      "description": "Collapse the bar widget when Spotify is not running."
+    }
+  }
+}

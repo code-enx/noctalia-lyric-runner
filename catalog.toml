@@ -1,0 +1,14 @@
+# Local Noctalia plugin catalog for Lyric Runner
+
+[[plugin]]
+id = "enx/lyric-runner"
+name = "Lyric Runner"
+version = "1.0.0"
+updated_at = 1796135312
+added_at = 1796135312
+author = "enx"
+license = "MIT"
+icon = "music-heart"
+description = "60 FPS animated top-bar Spotify lyric runner with adaptive title sizing, word-by-word karaoke sweep, and a one-click Liked Songs heart."
+plugin_api = 52
+tags = ["music", "media", "spotify", "lyrics"]

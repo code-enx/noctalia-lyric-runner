@@ -1,0 +1,82 @@
+id = "enx/lyric-runner"
+name = "Lyric Runner"
+version = "1.0.0"
+plugin_api = 52
+author = "enx"
+license = "MIT"
+dependencies = ["python3", "python-pyqt6"]
+tags = ["music", "media", "spotify", "lyrics"]
+icon = "music-heart"
+description = "60 FPS animated top-bar Spotify lyric runner with smart title sizing and a one-click Liked Songs heart."
+
+[[setting]]
+key = "spotify_client_id"
+type = "string"
+label_key = "settings.spotify_client_id.label"
+description_key = "settings.spotify_client_id.description"
+default = ""
+
+[[setting]]
+key = "heart_color_mode"
+type = "select"
+label_key = "settings.heart_color_mode.label"
+description_key = "settings.heart_color_mode.description"
+default = "rose"
+options = [
+  { value = "rose", label_key = "settings.heart_color_mode.options.rose" },
+  { value = "spotify", label_key = "settings.heart_color_mode.options.spotify" },
+  { value = "theme", label_key = "settings.heart_color_mode.options.theme" },
+]
+
+[[setting]]
+key = "use_desktop_fallback"
+type = "bool"
+label_key = "settings.use_desktop_fallback.label"
+description_key = "settings.use_desktop_fallback.description"
+default = true
+
+[[service]]
+id = "service"
+entry = "service.luau"
+
+[[panel]]
+id = "panel"
+entry = "panel.luau"
+width = 435
+height = 116
+placement = "attached"
+open_near_click = true
+
+[[widget]]
+id = "runner"
+entry = "widget.luau"
+hover_highlight = false
+
+  [widget.actions]
+  middle = "none"
+  right = "none"
+  scroll_up = "none"
+  scroll_down = "none"
+
+  [[widget.setting]]
+  key = "width"
+  type = "int"
+  label_key = "settings.width.label"
+  description_key = "settings.width.description"
+  default = 500
+  min = 320
+  max = 820
+
+  [[widget.setting]]
+  key = "show_album_art"
+  type = "bool"
+  label_key = "settings.show_album_art.label"
+  description_key = "settings.show_album_art.description"
+  default = false
+
+  [[widget.setting]]
+  key = "hide_when_stopped"
+  type = "bool"
+  label_key = "settings.hide_when_stopped.label"
+  description_key = "settings.hide_when_stopped.description"
+  default = false
